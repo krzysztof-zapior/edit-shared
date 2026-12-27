@@ -1,0 +1,25 @@
+{
+  "name": "edit-shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Code shared by VideoEdit and SlideEdit",
+  "exports": {
+    "./ContextMenu": "./src/ContextMenu.tsx",
+    "./FontPicker": "./src/FontPicker.tsx",
+    "./Icon": "./src/Icon.tsx",
+    "./HelpDialog": "./src/HelpDialog.tsx",
+    "./ShapePreview": "./src/ShapePreview.tsx",
+    "./base.css": "./src/base.css",
+    "./color": "./src/color.ts",
+    "./dev/*": "./src/dev/*.ts",
+    "./engine/*": "./src/engine/*.ts",
+    "./id": "./src/id.ts",
+    "./idle": "./src/idle.ts",
+    "./model/*": "./src/model/*.ts"
+  },
+  "peerDependencies": {
+    "@tauri-apps/api": "^2",
+    "react": "^19"
+  }
+}
