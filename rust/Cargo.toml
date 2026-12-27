@@ -2,6 +2,7 @@
 name = "edit-shared"
 version = "0.1.0"
 description = "Rust code shared by VideoEdit and SlideEdit"
+license = "MIT"
 edition = "2021"
 
 [dependencies]

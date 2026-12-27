@@ -67,3 +67,7 @@ and registers the commands by path in `tauri::generate_handler![…]`.
 - SlideEdit still draws slides with its own Canvas 2D renderer; the plan is for it to turn a
   slide into a project and draw it with the compositor here.
 - VideoEdit's frame decoding (WebCodecs), audio, media import and export are VideoEdit-only so far.
+
+## License
+
+[MIT](LICENSE) © 2026 Krzysztof Zapior
